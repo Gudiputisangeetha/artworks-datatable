@@ -1,0 +1,55 @@
+
+.art-table-container {
+  padding: 1rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.select-overlay-content {
+  padding: 1rem;
+  width: 200px;
+}
+
+.w-full {
+  width: 100% !important;
+}
+
+.mt-2 {
+  margin-top: 0.5rem !important;
+}
+
+.p-button-sm {
+  font-size: 0.875rem;
+  padding: 0.35rem 0.75rem;
+}
+
+.input-override input::placeholder {
+  color: #555 !important; 
+}
+
+.art-table-container {
+  padding: 2rem;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+
+.input-override input::placeholder {
+  color: #555 !important; 
+}
+
+.input-override input {
+  border: 1px solid #ccc !important;
+  color: #333 !important;
+}
+
+.overlay-button-primary {
+  background-color: #1976d2 !important;
+  border-color: #1976d2 !important;
+  color: white !important;
+  font-weight: 600;
+  width: 100%;
+}
+
+.art-table-container {
+  padding: 2rem;
+  font-family: 'Segoe UI', sans-serif;
+}
